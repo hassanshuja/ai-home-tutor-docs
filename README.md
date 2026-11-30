@@ -9,4 +9,6 @@ Build deep subject mastery at your own pace without leaving your browser tab.
 - **Support & Feedback:** Open an Issue in this repo for bug reports or feature requests.
 
 Download chrome extension and start for free: [https://chromewebstore.google.com/detail/glhefkfinlcehdpbcolpkmhagdlloipk](https://chromewebstore.google.com/detail/glhefkfinlcehdpbcolpkmhagdlloipk)
-![Uploading 1280x800 chrome.png…]()
+
+
+<img width="640" height="400" alt="1280x800 chrome" src="https://github.com/user-attachments/assets/cdef622b-429a-4935-8058-384627294444" />
